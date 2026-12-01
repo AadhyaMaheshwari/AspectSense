@@ -1,8 +1,5 @@
 # Negation-Aware Heterogeneous Aspect Graphs with Adaptive Multi-Kernel SVM (SAMKL+) for Aspect-Based Sentiment Analysis
 
-Group 23, Department of Electronics and Communication Engineering
-Aadhya Maheshwari (1024150212), Pranjal (1024150208)
-
 This project classifies the sentiment (negative, neutral, positive) of each aspect term in a review sentence. For every aspect it builds a small graph with typed nodes (aspect, opinion, negation, other) in which opinion words inside a negation scope are flipped. Three views of the instance (word TF-IDF, character TF-IDF and a Weisfeiler-Lehman graph kernel) are combined by SAMKL+, a multi-kernel SVM with soft, label-free sample gates.
 
 ## Pipeline
