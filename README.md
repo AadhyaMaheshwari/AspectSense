@@ -72,11 +72,10 @@ Results tables and figures are written to `ABSA_Project/results/`. Three splits 
 
 Stratified 80/20 split by sentence, seeds 42, 43 and 44, mean reported. All settings are chosen by 3-fold cross-validation on the training part only, with the score 0.9 x accuracy + 0.1 x macro-F1.
 
-## Results (mean of 3 splits, SemEval-2014)
+## Results 
 
 | Domain | SAMKL+ accuracy |
 |---|---|
 | Laptop | 0.705 |
 | Restaurant | 0.739 |
 
-Gains come mainly from the negation-aware representation. Inside one domain the adaptive weighting performs about the same as fixed equal weights.
