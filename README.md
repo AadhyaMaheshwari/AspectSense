@@ -36,7 +36,7 @@ ABSA_Project/
   utils.py               helpers and Weights and Biases logger
   main.py                run_all() and the AspectSentimentPredictor
   run.py                 command-line entry point
-notebook/DS_G23_final.ipynb   Colab notebook that writes and runs all of the above
+notebook/SAMKL.ipynb   Colab notebook that writes and runs all of the above
 requirements.txt
 ```
 
@@ -57,7 +57,7 @@ The Amazon and earphones labels are weak labels derived from star ratings.
 
 ## How to run
 
-Colab: open `notebook/DS_G23_final.ipynb`, upload the data files, and run all cells.
+Colab: open `SAMKL.ipynb`, upload the data files, and run all cells.
 
 Local:
 
